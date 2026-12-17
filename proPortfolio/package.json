@@ -55,8 +55,8 @@
     "tweakpane": "^4.0.5"
   },
   "devDependencies": {
-    "@angular/build": "^22.3.1",
-    "@angular/cli": "^22.3.1",
+    "@angular/build": "^22.3.2",
+    "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^22.3.3",
     "@types/three": "^0.185.3",
     "angular-three-plugin": "^4.2.4",
